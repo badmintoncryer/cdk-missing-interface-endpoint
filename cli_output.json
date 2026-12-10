@@ -576,6 +576,7 @@
     "com.amazonaws.us-east-1.ssm",
     "com.amazonaws.us-east-1.ssm-contacts",
     "com.amazonaws.us-east-1.ssm-fips",
+    "com.amazonaws.us-east-1.ssm-guiconnect",
     "com.amazonaws.us-east-1.ssm-incidents",
     "com.amazonaws.us-east-1.ssm-incidents-fips",
     "com.amazonaws.us-east-1.ssm-quicksetup",
