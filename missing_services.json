@@ -201,6 +201,7 @@
   "mpa",
   "mq-fips",
   "network-security-manager",
+  "networkmonitor-fips",
   "notifications",
   "notifications-contacts",
   "oam",
