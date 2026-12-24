@@ -140,6 +140,8 @@
     "com.amazonaws.us-east-1.cloudformation-fips",
     "com.amazonaws.us-east-1.cloudhsmv2",
     "com.amazonaws.us-east-1.cloudhsmv2-fips",
+    "com.amazonaws.us-east-1.cloudshell",
+    "com.amazonaws.us-east-1.cloudshell-auth",
     "com.amazonaws.us-east-1.cloudtrail",
     "com.amazonaws.us-east-1.cloudtrail-fips",
     "com.amazonaws.us-east-1.cloudwatch-omni",
